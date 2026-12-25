@@ -1,0 +1,248 @@
+{
+  "gamma": 0.8,
+  "patterns": [
+    {
+      "pattern": [
+        -1,
+        -1,
+        -1
+      ],
+      "reward": 0.0,
+      "observations": 0
+    },
+    {
+      "pattern": [
+        -1,
+        -1,
+        0
+      ],
+      "reward": 0.0,
+      "observations": 0
+    },
+    {
+      "pattern": [
+        -1,
+        -1,
+        1
+      ],
+      "reward": 5499.0400000001655,
+      "observations": 23000
+    },
+    {
+      "pattern": [
+        -1,
+        0,
+        -1
+      ],
+      "reward": 0.0,
+      "observations": 0
+    },
+    {
+      "pattern": [
+        -1,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "observations": 0
+    },
+    {
+      "pattern": [
+        -1,
+        0,
+        1
+      ],
+      "reward": 153.80799999999965,
+      "observations": 36673
+    },
+    {
+      "pattern": [
+        -1,
+        1,
+        -1
+      ],
+      "reward": 7457.120000000303,
+      "observations": 23505
+    },
+    {
+      "pattern": [
+        -1,
+        1,
+        0
+      ],
+      "reward": 1785.76799999998,
+      "observations": 36413
+    },
+    {
+      "pattern": [
+        -1,
+        1,
+        1
+      ],
+      "reward": -4342.671999999974,
+      "observations": 48165
+    },
+    {
+      "pattern": [
+        0,
+        -1,
+        -1
+      ],
+      "reward": 0.0,
+      "observations": 0
+    },
+    {
+      "pattern": [
+        0,
+        -1,
+        0
+      ],
+      "reward": 0.0,
+      "observations": 0
+    },
+    {
+      "pattern": [
+        0,
+        -1,
+        1
+      ],
+      "reward": -624.8240000000048,
+      "observations": 36547
+    },
+    {
+      "pattern": [
+        0,
+        0,
+        -1
+      ],
+      "reward": 0.0,
+      "observations": 0
+    },
+    {
+      "pattern": [
+        0,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "observations": 0
+    },
+    {
+      "pattern": [
+        0,
+        0,
+        1
+      ],
+      "reward": -614.966400000191,
+      "observations": 132332
+    },
+    {
+      "pattern": [
+        0,
+        1,
+        -1
+      ],
+      "reward": 1702.5679999999836,
+      "observations": 36651
+    },
+    {
+      "pattern": [
+        0,
+        1,
+        0
+      ],
+      "reward": 3413.7279999997536,
+      "observations": 133019
+    },
+    {
+      "pattern": [
+        0,
+        1,
+        1
+      ],
+      "reward": 4409.880000000713,
+      "observations": 49318
+    },
+    {
+      "pattern": [
+        1,
+        -1,
+        -1
+      ],
+      "reward": 5435.920000000183,
+      "observations": 23129
+    },
+    {
+      "pattern": [
+        1,
+        -1,
+        0
+      ],
+      "reward": -529.6720000000106,
+      "observations": 35923
+    },
+    {
+      "pattern": [
+        1,
+        -1,
+        1
+      ],
+      "reward": -7345.94399999997,
+      "observations": 46332
+    },
+    {
+      "pattern": [
+        1,
+        0,
+        -1
+      ],
+      "reward": 120.02400000000009,
+      "observations": 36454
+    },
+    {
+      "pattern": [
+        1,
+        0,
+        0
+      ],
+      "reward": -445.28159999995665,
+      "observations": 133137
+    },
+    {
+      "pattern": [
+        1,
+        0,
+        1
+      ],
+      "reward": 2321.384000000024,
+      "observations": 49355
+    },
+    {
+      "pattern": [
+        1,
+        1,
+        -1
+      ],
+      "reward": -4094.4399999999473,
+      "observations": 47937
+    },
+    {
+      "pattern": [
+        1,
+        1,
+        0
+      ],
+      "reward": 4302.20000000066,
+      "observations": 49532
+    },
+    {
+      "pattern": [
+        1,
+        1,
+        1
+      ],
+      "reward": 45402.0,
+      "observations": 45402
+    }
+  ]
+}
