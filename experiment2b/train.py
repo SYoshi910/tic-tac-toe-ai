@@ -40,12 +40,29 @@ def settings(seed, smoke):
 
 
 def write_metrics(folder, rows):
-    temp = folder / "metrics.tmp"
-    with temp.open("w", newline="", encoding="utf-8") as file:
+    # A reader (e.g. Excel) may prevent Windows from replacing the CSV.
+    # Never reuse a previous interrupted run's temporary file.
+    with tempfile.NamedTemporaryFile(mode="w", dir=folder, prefix=".metrics-",
+                                     newline="", encoding="utf-8", delete=False) as file:
+        temp = Path(file.name)
         writer = csv.DictWriter(file, fieldnames=rows[0].keys())
         writer.writeheader()
         writer.writerows(rows)
-    temp.replace(folder / "metrics.csv")
+    for delay in (0, .05, .15, .3):
+        time.sleep(delay)
+        try:
+            temp.replace(folder / "metrics.csv")
+            return
+        except PermissionError:
+            continue
+    # The unique file already contains the complete history. Publish it under
+    # a fresh name and retry the standard filename at the next measurement.
+    backup = folder / f"metrics-{rows[-1]['game']:06d}-{temp.name[9:]}.csv"
+    try:
+        temp.rename(backup)
+    except PermissionError:
+        backup = temp
+    print(f"metrics.csv locked. Saved all metrics in {backup}. Continuing.", flush=True)
 
 
 def checkpoint(folder, models, opponents, state):

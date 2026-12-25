@@ -1,0 +1,49 @@
+{
+  "seed": 42,
+  "games": 200000,
+  "evaluation": 5000,
+  "checkpoint": 20000,
+  "positions": 24,
+  "pairs": 4,
+  "schedule": [
+    [
+      0,
+      1.0
+    ],
+    [
+      150000,
+      0.5
+    ],
+    [
+      180000,
+      0.2
+    ],
+    [
+      198000,
+      0.05
+    ],
+    [
+      200000,
+      0.05
+    ]
+  ],
+  "split_sha256": "38cc5ccd5f5b450ab3f7c93eac310bf5e2ee0e9cefc7ed7c442eec4ab7d16d84",
+  "architectures": {
+    "A": [
+      18,
+      32,
+      16,
+      1
+    ],
+    "B": [
+      18,
+      64,
+      32,
+      16,
+      1
+    ]
+  },
+  "gamma": 0.8,
+  "learning_rate": 0.1,
+  "numpy": "2.0.2"
+}

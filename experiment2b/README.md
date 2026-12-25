@@ -50,3 +50,19 @@ Game zero records a uniform random policy and both untrained models. Both traine
 - metrics.csv contains one row per model, game count, input condition, dataset and mode. Training loss is the mean half-squared error over updates since the preceding measurement. Loss, training seconds, weight maximum and gaps repeat across related rows. Avoid summing repeated values.
 - checkpoint_020000 through checkpoint_200000 contain A.npz, B.npz and state.json. The latter stores RNG states, progress, elapsed times and metrics. Use Network.load from experiment2b.network for either model file.
 - training_seconds measures cumulative per-model gameplay and updates. The progress clock includes periodic evaluations, excludes initial fixture preparation and baselines, and excludes downtime. ETA is approximate, especially before the first evaluation and during the extra final comparisons.
+
+## Milestone 3 dashboard
+
+Run this in a second PowerShell window from the project root after settings.json exists.
+
+```powershell
+.\.venv\Scripts\python.exe -m experiment2b.dashboard runs/2b-full
+```
+
+Open http://127.0.0.1:8765/ locally. Use --port 8766 if needed. Stop a foreground server with Ctrl+C. No extra dependencies are required.
+
+The browser checks the run every three seconds. Curves reflect completed evaluations. Play uses complete checkpoint pairs only. Latest on new round keeps an active round on its selected checkpoint. Switching model or checkpoint manually keeps the board for comparison. Inspect both sides lets you choose any legal move or step through the model's choices. The server rejects held-out configurations before inference.
+
+If another Windows program blocks replacement of metrics.csv, the trainer retries and then saves a timestamped or uniquely named fallback CSV. The dashboard reads the newest published CSV. The next successful write restores the complete history in metrics.csv. Checkpoint recovery still uses state.json.
+
+Run dashboard tests with python -m unittest experiment2b.test_dashboard.

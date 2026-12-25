@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2B / Rule generalization</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><div class="wrap flex"><b class="logo">×○</b><strong>Experiment 2B</strong>
+<nav><button id="monitor" class="active">Training</button><button id="arena">Play & inspect</button></nav>
+<small id="sync" role="status">Connecting...</small></div></header>
+<main class="wrap">
+<div class="flex"><h1 id="title">Rule generalization</h1><small id="run"></small></div>
+<div class="flex progress"><b id="count"></b><progress id="bar" value="0"></progress><span id="saved"></span></div>
+<div id="notice" role="alert"></div>
+<section id="results">
+<div class="flex filters"><select id="mode" aria-label="Game mode"><option value="all">Both modes</option><option value="normal">Normal</option><option value="reverse">Reverse</option></select>
+<select id="metric" aria-label="Chart metric"><option value="accuracy">Optimal accuracy</option><option value="meaningful_accuracy">Meaningful accuracy</option><option value="win">Win rate</option><option value="loss">Loss rate</option><option value="draw">Draw rate</option><option value="training_loss">SGD loss</option><option value="training_seconds">Training time (s)</option></select>
+<span id="legend"></span></div>
+<div class="pair" id="charts"></div>
+<article><div class="flex"><h2>Performance</h2><select id="at" aria-label="Evaluation step"></select></div>
+<div class="scroll"><table><thead><tr><th>Model</th><th>Dataset</th><th>Optimal</th><th>Meaningful</th><th>Win</th><th>Draw</th><th>Loss</th><th>SGD loss</th><th>Time</th></tr></thead><tbody id="scores"></tbody></table></div>
+<small>Random baseline at game zero · Time is cumulative per model. SGD loss is the mean per update since the previous evaluation.</small></article>
+<article><h2>Rule input comparison</h2><div id="conditions" class="scroll"></div></article>
+</section>
+<section id="play" hidden>
+<div class="flex filters">
+<select id="model" aria-label="Opponent"><option value="A">Model A</option><option value="B">Model B</option></select>
+<select id="step" aria-label="Checkpoint"></select>
+<select id="side" aria-label="Your side"><option value="1">Play as X</option><option value="-1">Play as O</option><option value="0">Inspect both sides</option></select>
+<button id="restart" class="primary">New round</button></div>
+<div class="playgrid"><article><div class="flex"><h2>Rule inputs</h2><b id="pool"></b></div>
+<div id="rules"></div><div class="flex"><button id="training">Sample train</button><button id="validation">Sample validation</button></div>
+<p id="bits"></p><small>Changing rules starts a new round. Test configurations stay locked.</small></article>
+<article><h2 id="turn"></h2><small id="playing"></small><div id="board"></div>
+<div class="flex"><button id="undo">Undo</button><button id="apply" class="primary">Play model move</button></div><p id="hint"></p></article>
+<article><h2>Move analysis</h2><p id="compare"></p><div id="analysis"></div><small>Cells 1–9 run left to right, top to bottom. Scores are raw network values for the player to move. Higher is better.</small></article></div>
+</section>
+<footer>Local dashboard &nbsp; / &nbsp; Read-only training files &nbsp; / &nbsp; Test set locked</footer>
+</main><script src="/app.js"></script></body></html>
