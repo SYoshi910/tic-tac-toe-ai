@@ -1,0 +1,2 @@
+epoch,penalty,updates,training_seconds,evaluation_seconds,mean_prediction,mean_budget,mean_binary,mean_total,mean_total_l2,mean_soft_count,mean_collapsed,max_gradient,max_abs_weight
+6,log,1528,163.43966629999997,4.225359699999998,0.056755706676970184,2.9446987713158195,0.2492953743466487,0.05722685848038071,1.2066714545498414,9209.036634004397,0.0,6.097542195525034,1.3076606796373524

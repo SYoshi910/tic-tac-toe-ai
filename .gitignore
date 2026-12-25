@@ -4,3 +4,8 @@ __pycache__/
 runs/**/metrics.tmp
 runs/**/.metrics-*
 runs/**/.saving-*/
+
+# Keep intermediate 2D weights local, publish the final model and all reports.
+runs/2d-log/recovery.npz
+runs/2d-log/epoch_*/model.npz
+!runs/2d-log/epoch_030/model.npz

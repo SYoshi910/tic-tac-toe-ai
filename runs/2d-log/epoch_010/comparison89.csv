@@ -1,0 +1,9 @@
+budget,evaluated,at_most_89,compliance_89_pct,all_meaningful_accuracy,compliant_only_accuracy,compliant_meaningful,collapsed_compliant,eligible_full_comparison,above_reference_with_full_coverage
+50,8,0,0.0,13.930348258706468,,0,0,False,False
+89,8,0,0.0,12.437810945273633,,0,0,False,False
+100,8,0,0.0,12.935323383084578,,0,0,False,False
+250,8,0,0.0,13.432835820895523,,0,0,False,False
+500,8,0,0.0,13.432835820895523,,0,0,False,False
+1000,8,0,0.0,10.945273631840797,,0,0,False,False
+2500,8,0,0.0,11.442786069651742,,0,0,False,False
+5000,8,0,0.0,11.940298507462687,,0,0,False,False

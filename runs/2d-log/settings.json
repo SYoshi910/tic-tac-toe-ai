@@ -1,0 +1,20 @@
+{
+  "experiment": "2D",
+  "version": 1,
+  "smoke": false,
+  "penalty": "log",
+  "folded": true,
+  "epochs": 30,
+  "batch_size": 50,
+  "seed": 42,
+  "rate": 0.03,
+  "dataset": "8451831f79d31d4952e2f610536278cd4fe6e9ae8bd5deb47ca5d2344de70654",
+  "numpy": "2.0.2",
+  "norm_interval": 100,
+  "recovery_interval": 250,
+  "budget_range": [
+    50,
+    5000
+  ],
+  "sampling": "log-uniform"
+}
