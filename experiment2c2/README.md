@@ -52,3 +52,11 @@ Export selects final by default. Select --best or --epoch N instead if desired. 
 - Diagnostics include gradient L2 norms (weights and biases jointly per layer), parameter distributions, maximum weights, ReLU zero fractions and the fraction of units never activated. Generated distributions cover the 442 allowed configurations. Specialist activity is tracked by hidden slot. Inactive slots need not represent the same feature across rules.
 - best/selection.json identifies the earliest highest Validation B meaningful accuracy across both modes, including epoch zero. best/ and final/ store separate models. Validation B is used for model selection, so the best score is selection-biased. Compare final models for a fixed-epoch comparison. The final test remains locked.
 - latency.json reports the final generators on four fixed Validation B rules, two per mode. Each timing uses 20 warm-ups and the median of seven blocks of 100 calls. Execution uses the same NumPy kernel and identical candidate boards, in batches of one and 50. The archived epoch-10 supervised B also receives its nine rule inputs. Inputs are prepared before timing. Generation includes rule validation and constructing the player. Break-even calls = ceiling(generation time / time saved per inference call), or null if there is no saving. Multiply by batch size for afterstates. These local measurements depend on hardware and concurrent load.
+
+## Live specialist game
+
+Run `python -m experiment2c2.play` from the project root. The default run is runs/2c2-full. For a different completed run, add `--run runs/your-run`.
+
+The highest Validation B meaningful-accuracy checkpoint opens by default. Select B, C, D or E and Best or Final. You can play either side. Every permitted rule change clears the board, cancels pending moves, and generates a fresh specialist. Restart round keeps the current specialist. Invalid and held-out configurations disable play and generation.
+
+Each grid row shows a hidden unit's nine input weights, bias and output weight. Hover for numeric values. The output bias appears below. More intense shades indicate greater magnitudes up to 1. Generation time is a single live measurement in microseconds. The game uses the standalone specialist for moves without any training or minimax.

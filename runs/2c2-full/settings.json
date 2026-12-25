@@ -1,0 +1,43 @@
+{
+  "epochs": 30,
+  "batch_size": 50,
+  "learning_rate": 0.03,
+  "seed": 42,
+  "smoke": false,
+  "hashes": {
+    "sha256": "8451831f79d31d4952e2f610536278cd4fe6e9ae8bd5deb47ca5d2344de70654",
+    "split_hash": "38cc5ccd5f5b450ab3f7c93eac310bf5e2ee0e9cefc7ed7c442eec4ab7d16d84"
+  },
+  "numpy": "2.0.2",
+  "architectures": {
+    "B": [
+      9,
+      64,
+      64,
+      64,
+      64,
+      89
+    ],
+    "C": [
+      9,
+      32,
+      64,
+      128,
+      89
+    ],
+    "D": [
+      9,
+      128,
+      64,
+      32,
+      89
+    ],
+    "E": [
+      9,
+      64,
+      16,
+      64,
+      89
+    ]
+  }
+}

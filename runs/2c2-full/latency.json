@@ -1,0 +1,330 @@
+{
+  "cpu": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+  "platform": "Windows-10-10.0.26100-SP0",
+  "numpy": "2.0.2",
+  "warmup": 20,
+  "repeats": 7,
+  "calls_per_repeat": 100,
+  "measurements": [
+    {
+      "model": "B",
+      "rules": "000000110",
+      "batch": 1,
+      "generation_us": 11.486000000004992,
+      "specialist_us": 3.2630000000466453,
+      "generalist_B_us": 7.048000000011712,
+      "break_even_calls": 4,
+      "break_even_afterstates": 4
+    },
+    {
+      "model": "C",
+      "rules": "000000110",
+      "batch": 1,
+      "generation_us": 10.363999999967177,
+      "specialist_us": 3.237000000027024,
+      "generalist_B_us": 7.048000000011712,
+      "break_even_calls": 3,
+      "break_even_afterstates": 3
+    },
+    {
+      "model": "D",
+      "rules": "000000110",
+      "batch": 1,
+      "generation_us": 9.93200000003469,
+      "specialist_us": 3.219000000029837,
+      "generalist_B_us": 7.048000000011712,
+      "break_even_calls": 3,
+      "break_even_afterstates": 3
+    },
+    {
+      "model": "E",
+      "rules": "000000110",
+      "batch": 1,
+      "generation_us": 9.374999999991473,
+      "specialist_us": 3.220999999982155,
+      "generalist_B_us": 7.048000000011712,
+      "break_even_calls": 3,
+      "break_even_afterstates": 3
+    },
+    {
+      "model": "B",
+      "rules": "000000110",
+      "batch": 50,
+      "generation_us": 11.50400000000218,
+      "specialist_us": 3.906000000029053,
+      "generalist_B_us": 16.54299999998443,
+      "break_even_calls": 1,
+      "break_even_afterstates": 50
+    },
+    {
+      "model": "C",
+      "rules": "000000110",
+      "batch": 50,
+      "generation_us": 10.28800000000274,
+      "specialist_us": 3.9220000000028676,
+      "generalist_B_us": 16.54299999998443,
+      "break_even_calls": 1,
+      "break_even_afterstates": 50
+    },
+    {
+      "model": "D",
+      "rules": "000000110",
+      "batch": 50,
+      "generation_us": 9.962999999970634,
+      "specialist_us": 3.92800000000193,
+      "generalist_B_us": 16.54299999998443,
+      "break_even_calls": 1,
+      "break_even_afterstates": 50
+    },
+    {
+      "model": "E",
+      "rules": "000000110",
+      "batch": 50,
+      "generation_us": 9.40900000003353,
+      "specialist_us": 3.930000000025302,
+      "generalist_B_us": 16.54299999998443,
+      "break_even_calls": 1,
+      "break_even_afterstates": 50
+    },
+    {
+      "model": "B",
+      "rules": "000000111",
+      "batch": 1,
+      "generation_us": 11.465000000043801,
+      "specialist_us": 3.2199999999704687,
+      "generalist_B_us": 7.024000000015462,
+      "break_even_calls": 4,
+      "break_even_afterstates": 4
+    },
+    {
+      "model": "C",
+      "rules": "000000111",
+      "batch": 1,
+      "generation_us": 10.255000000043424,
+      "specialist_us": 3.219000000029837,
+      "generalist_B_us": 7.024000000015462,
+      "break_even_calls": 3,
+      "break_even_afterstates": 3
+    },
+    {
+      "model": "D",
+      "rules": "000000111",
+      "batch": 1,
+      "generation_us": 9.969999999981383,
+      "specialist_us": 3.262999999975591,
+      "generalist_B_us": 7.024000000015462,
+      "break_even_calls": 3,
+      "break_even_afterstates": 3
+    },
+    {
+      "model": "E",
+      "rules": "000000111",
+      "batch": 1,
+      "generation_us": 9.421000000031654,
+      "specialist_us": 3.2660000000106493,
+      "generalist_B_us": 7.024000000015462,
+      "break_even_calls": 3,
+      "break_even_afterstates": 3
+    },
+    {
+      "model": "B",
+      "rules": "000000111",
+      "batch": 50,
+      "generation_us": 11.452999999974622,
+      "specialist_us": 3.888000000031866,
+      "generalist_B_us": 16.174000000006572,
+      "break_even_calls": 1,
+      "break_even_afterstates": 50
+    },
+    {
+      "model": "C",
+      "rules": "000000111",
+      "batch": 50,
+      "generation_us": 10.333000000031234,
+      "specialist_us": 3.9040000000056807,
+      "generalist_B_us": 16.174000000006572,
+      "break_even_calls": 1,
+      "break_even_afterstates": 50
+    },
+    {
+      "model": "D",
+      "rules": "000000111",
+      "batch": 50,
+      "generation_us": 9.956999999971572,
+      "specialist_us": 3.89099999999587,
+      "generalist_B_us": 16.174000000006572,
+      "break_even_calls": 1,
+      "break_even_afterstates": 50
+    },
+    {
+      "model": "E",
+      "rules": "000000111",
+      "batch": 50,
+      "generation_us": 9.378999999967164,
+      "specialist_us": 3.8570000000248683,
+      "generalist_B_us": 16.174000000006572,
+      "break_even_calls": 1,
+      "break_even_afterstates": 50
+    },
+    {
+      "model": "B",
+      "rules": "111101000",
+      "batch": 1,
+      "generation_us": 11.630999999994174,
+      "specialist_us": 3.279999999961092,
+      "generalist_B_us": 7.067999999961216,
+      "break_even_calls": 4,
+      "break_even_afterstates": 4
+    },
+    {
+      "model": "C",
+      "rules": "111101000",
+      "batch": 1,
+      "generation_us": 10.37500000002467,
+      "specialist_us": 3.2310000000279615,
+      "generalist_B_us": 7.067999999961216,
+      "break_even_calls": 3,
+      "break_even_afterstates": 3
+    },
+    {
+      "model": "D",
+      "rules": "111101000",
+      "batch": 1,
+      "generation_us": 10.028000000019688,
+      "specialist_us": 3.226999999981217,
+      "generalist_B_us": 7.067999999961216,
+      "break_even_calls": 3,
+      "break_even_afterstates": 3
+    },
+    {
+      "model": "E",
+      "rules": "111101000",
+      "batch": 1,
+      "generation_us": 9.514999999993279,
+      "specialist_us": 3.2290000000045893,
+      "generalist_B_us": 7.067999999961216,
+      "break_even_calls": 3,
+      "break_even_afterstates": 3
+    },
+    {
+      "model": "B",
+      "rules": "111101000",
+      "batch": 50,
+      "generation_us": 11.539999999996553,
+      "specialist_us": 3.9209999999911815,
+      "generalist_B_us": 16.32799999995882,
+      "break_even_calls": 1,
+      "break_even_afterstates": 50
+    },
+    {
+      "model": "C",
+      "rules": "111101000",
+      "batch": 50,
+      "generation_us": 10.39200000001017,
+      "specialist_us": 3.8849999999968077,
+      "generalist_B_us": 16.32799999995882,
+      "break_even_calls": 1,
+      "break_even_afterstates": 50
+    },
+    {
+      "model": "D",
+      "rules": "111101000",
+      "batch": 50,
+      "generation_us": 9.988999999990256,
+      "specialist_us": 3.907000000040739,
+      "generalist_B_us": 16.32799999995882,
+      "break_even_calls": 1,
+      "break_even_afterstates": 50
+    },
+    {
+      "model": "E",
+      "rules": "111101000",
+      "batch": 50,
+      "generation_us": 9.361999999981663,
+      "specialist_us": 3.889999999984184,
+      "generalist_B_us": 16.32799999995882,
+      "break_even_calls": 1,
+      "break_even_afterstates": 50
+    },
+    {
+      "model": "B",
+      "rules": "111101001",
+      "batch": 1,
+      "generation_us": 11.414000000016244,
+      "specialist_us": 3.2130000000307746,
+      "generalist_B_us": 7.037999999965905,
+      "break_even_calls": 3,
+      "break_even_afterstates": 3
+    },
+    {
+      "model": "C",
+      "rules": "111101001",
+      "batch": 1,
+      "generation_us": 10.253000000020052,
+      "specialist_us": 3.243999999966718,
+      "generalist_B_us": 7.037999999965905,
+      "break_even_calls": 3,
+      "break_even_afterstates": 3
+    },
+    {
+      "model": "D",
+      "rules": "111101001",
+      "batch": 1,
+      "generation_us": 9.958999999994944,
+      "specialist_us": 3.261000000023273,
+      "generalist_B_us": 7.037999999965905,
+      "break_even_calls": 3,
+      "break_even_afterstates": 3
+    },
+    {
+      "model": "E",
+      "rules": "111101001",
+      "batch": 1,
+      "generation_us": 9.312999999977478,
+      "specialist_us": 3.2550000000242107,
+      "generalist_B_us": 7.037999999965905,
+      "break_even_calls": 3,
+      "break_even_afterstates": 3
+    },
+    {
+      "model": "B",
+      "rules": "111101001",
+      "batch": 50,
+      "generation_us": 11.555999999970368,
+      "specialist_us": 3.92800000000193,
+      "generalist_B_us": 16.22900000000982,
+      "break_even_calls": 1,
+      "break_even_afterstates": 50
+    },
+    {
+      "model": "C",
+      "rules": "111101001",
+      "batch": 50,
+      "generation_us": 10.27300000004061,
+      "specialist_us": 3.8810000000211176,
+      "generalist_B_us": 16.22900000000982,
+      "break_even_calls": 1,
+      "break_even_afterstates": 50
+    },
+    {
+      "model": "D",
+      "rules": "111101001",
+      "batch": 50,
+      "generation_us": 9.957000000042626,
+      "specialist_us": 3.892000000007556,
+      "generalist_B_us": 16.22900000000982,
+      "break_even_calls": 1,
+      "break_even_afterstates": 50
+    },
+    {
+      "model": "E",
+      "rules": "111101001",
+      "batch": 50,
+      "generation_us": 9.451000000026966,
+      "specialist_us": 3.895999999983246,
+      "generalist_B_us": 16.22900000000982,
+      "break_even_calls": 1,
+      "break_even_afterstates": 50
+    }
+  ]
+}
