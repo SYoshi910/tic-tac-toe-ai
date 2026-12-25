@@ -1,0 +1,7592 @@
+{
+  "seed": 42,
+  "smoke": false,
+  "epochs": 10,
+  "learning_rate": 0.1,
+  "networks": {
+    "A": [
+      18,
+      32,
+      16,
+      1
+    ],
+    "B": [
+      18,
+      64,
+      32,
+      16,
+      1
+    ]
+  },
+  "numpy": "2.0.2",
+  "data": {
+    "summary": {
+      "training": {
+        "positions": 76400,
+        "candidates": 272257,
+        "canonical_inputs": 131431,
+        "configurations": 382
+      },
+      "validation_a": {
+        "positions": 19100,
+        "candidates": 68505,
+        "canonical_inputs": 60049,
+        "configurations": 382
+      },
+      "validation_b": {
+        "positions": 3000,
+        "candidates": 10682,
+        "canonical_inputs": 9312,
+        "configurations": 60
+      }
+    },
+    "cross_split_afterstate_overlap": 0,
+    "seed": 42,
+    "smoke": false,
+    "seconds": 9.630049099999999,
+    "counts": [
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "eligible": 5160,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "eligible": 5160,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "eligible": 5160,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "eligible": 5160,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "eligible": 5038,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "eligible": 5038,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4664,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4664,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4770,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4770,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eligible": 5030,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "eligible": 5030,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4770,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4770,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4770,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4770,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4648,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4648,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4794,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4794,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4664,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4664,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4664,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4664,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4534,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4534,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "eligible": 5030,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "eligible": 5030,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4770,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4770,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4770,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4770,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4648,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4648,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eligible": 5030,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "eligible": 5030,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4770,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4770,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4648,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4648,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4648,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4648,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4664,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4664,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4664,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4664,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4534,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4534,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4648,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4648,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4786,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4786,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4656,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4656,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4526,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4526,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4786,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4786,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4656,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4656,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4656,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4656,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4786,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4786,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4656,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4656,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4526,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4526,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4672,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4672,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4542,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4542,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4542,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4542,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4412,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4412,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4770,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4770,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eligible": 5030,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "eligible": 5030,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4770,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4770,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4900,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4770,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4770,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4648,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4648,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4794,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4794,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4664,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4664,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4664,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4664,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4534,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4534,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eligible": 5038,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "eligible": 5038,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4648,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4648,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4648,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4648,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4786,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4786,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4656,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4656,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4656,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4656,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4648,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4648,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4786,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4786,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4526,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4526,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4786,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4786,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4656,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4656,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4656,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4656,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4542,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4542,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4542,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4542,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4412,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4412,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4648,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4648,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4786,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4786,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4656,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4656,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4526,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4526,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4908,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4778,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4786,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4786,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4656,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4656,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4656,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4656,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4786,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4786,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4656,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4656,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4526,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4526,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4672,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4672,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4542,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4542,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4542,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4542,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4412,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4412,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4664,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4664,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4794,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4794,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4664,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4664,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4664,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4664,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4534,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4534,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4664,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4664,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4664,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4664,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4534,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4534,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4672,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4672,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4542,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4542,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4542,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4542,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4412,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4412,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4794,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4794,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4664,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4664,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4664,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4664,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4534,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4534,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4542,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4542,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4542,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4542,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4412,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4412,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4672,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4672,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4542,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4542,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4542,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4542,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4412,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4412,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4428,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4428,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4428,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4428,
+        "training": 200,
+        "validation_a": 50,
+        "validation_b": 0
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 5030,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 5030,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "eligible": 5160,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "eligible": 5160,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eligible": 5160,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "eligible": 5160,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eligible": 5160,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "eligible": 5160,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4778,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4778,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eligible": 5160,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "eligible": 5160,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4648,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4648,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4648,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4648,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eligible": 5160,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "eligible": 5160,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eligible": 5030,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "eligible": 5030,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4908,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4908,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4908,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4908,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4648,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4648,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4908,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4908,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4648,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4648,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4526,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4526,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eligible": 5160,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "eligible": 5160,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4648,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4648,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4648,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4648,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4778,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4778,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4526,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4526,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "eligible": 4656,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "eligible": 4656,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "eligible": 4656,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "eligible": 4656,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4526,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4526,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4672,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4672,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4648,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4648,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4908,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4908,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4648,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4648,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "eligible": 4526,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "eligible": 4526,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "eligible": 4672,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      },
+      {
+        "rules": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "eligible": 4672,
+        "training": 0,
+        "validation_a": 0,
+        "validation_b": 50
+      }
+    ],
+    "split_hash": "38cc5ccd5f5b450ab3f7c93eac310bf5e2ee0e9cefc7ed7c442eec4ab7d16d84",
+    "version": 1,
+    "sha256": "8451831f79d31d4952e2f610536278cd4fe6e9ae8bd5deb47ca5d2344de70654"
+  },
+  "original_training_overlap": {
+    "all": {
+      "exact_decisions": 498,
+      "equivalent_decisions": 2630,
+      "positions_with_input_overlap": 5434,
+      "exact_inputs": 5024,
+      "equivalent_inputs": 22135
+    },
+    "normal": {
+      "exact_decisions": 245,
+      "equivalent_decisions": 1281,
+      "positions_with_input_overlap": 2705,
+      "exact_inputs": 2544,
+      "equivalent_inputs": 10965
+    },
+    "reverse": {
+      "exact_decisions": 253,
+      "equivalent_decisions": 1349,
+      "positions_with_input_overlap": 2729,
+      "exact_inputs": 2480,
+      "equivalent_inputs": 11170
+    }
+  },
+  "benchmark_positions": 24,
+  "pairs": 4
+}
